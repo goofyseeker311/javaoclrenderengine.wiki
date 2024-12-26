@@ -7,4 +7,4 @@ optimizations:
 - deferred texture fetch for closest pixel
 
 fixes:
-- plane rays parallel triangle wrong line end-points
+- plane parallel triangle intersection wrong line end-points
