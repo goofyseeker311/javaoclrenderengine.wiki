@@ -2,7 +2,6 @@ TODO list:
 
 optimizations:
 - pre-calculated transformed camera rays and planes
-- local cached vertical scan line segment z-buffer
 - deferred texture fetch for closest pixel
 
 fixes:
